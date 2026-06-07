@@ -1,0 +1,13 @@
+# Internal interview-prep notes — never publish
+interview-prep-qa.txt
+
+# Original 4K master (121MB, over GitHub's limit) — the web MP4 is committed instead
+assets/about-me-drone.mov
+
+# macOS / editor cruft
+.DS_Store
+
+# Local render/screenshot scratch files
+_*.html
+_*.png
+_merge.py
